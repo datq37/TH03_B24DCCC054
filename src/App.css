@@ -1,0 +1,175 @@
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.ung-dung {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px 24px 32px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.thanh-dieu-huong {
+  display: flex;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 24px;
+}
+
+.thanh-dieu-huong a {
+  text-decoration: none;
+  color: #1f2933;
+  font-weight: 600;
+}
+
+.trang-chu h1,
+.trang-form h2,
+.trang-chi-tiet h2 {
+  margin: 0 0 16px;
+}
+
+.tieu-de-trang {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+button {
+  border: 1px solid #1f7a8c;
+  background-color: #1f7a8c;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.khoi-tim-kiem {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.thanh-tim-kiem,
+.bo-loc > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bo-loc {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+input,
+select,
+textarea {
+  padding: 8px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.thong-tin-tong {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.danh-sach-san-pham {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.the-san-pham {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  background-color: #fafafa;
+}
+
+.hanh-dong-the {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.phan-trang {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.phan-trang button {
+  background-color: #fff;
+  color: #1f2933;
+  border: 1px solid #cbd5e0;
+}
+
+.phan-trang button.dang-chon {
+  background-color: #1f7a8c;
+  color: #fff;
+}
+
+.form-san-pham {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-san-pham label {
+  font-weight: 500;
+}
+
+.form-san-pham button {
+  align-self: flex-start;
+}
+
+.loi {
+  color: #c53030;
+  font-size: 0.9rem;
+}
+
+.trang-form,
+.trang-chi-tiet {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.nut-phu {
+  background-color: #ffffff;
+  color: #1f7a8c;
+  border: 1px solid #1f7a8c;
+  align-self: flex-start;
+}
+
+.thong-bao-trong {
+  padding: 16px;
+  background-color: #fff5f5;
+  border-radius: 8px;
+  border: 1px solid #fed7d7;
+}
+
+.hanh-dong-trang {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
